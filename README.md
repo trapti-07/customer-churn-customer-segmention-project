@@ -1,4 +1,4 @@
-📊 Customer Churn Prediction Project
+📊 Customer Segmentation & Churn Prediction Project
 
 This project focuses on predicting customer churn using machine learning. Customer churn means identifying whether a customer is likely to leave a service or continue using it. The aim of this project is to analyze customer-related data, clean and preprocess the dataset, and build a prediction model that can help understand churn patterns.
 
